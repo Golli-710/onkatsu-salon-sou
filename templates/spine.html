@@ -20,6 +20,8 @@
 <noscript>
 <style>.desktop-nav{display:flex!important;flex-wrap:wrap}.site-header{height:auto;flex-wrap:wrap}.menu-open-button{display:none!important}</style>
 </noscript>
+<link rel="stylesheet" href="{{BASE}}assets/css/spine-slider.css">
+<script src="{{BASE}}assets/js/spine-slider.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">本文へ移動</a>
@@ -67,9 +69,9 @@
 </a>
 </div>
 </div>
-<div class="detail-visual">
-<img src="{{BASE}}assets/images/s-2016x1512_v-frms_webp_33618946-cf2f-420d-b22b-d9013a029444_regular.webp" alt="SOUの脊椎セラピー用V4ベッド" width="960" height="720" fetchpriority="high" loading="eager" decoding="async">
-</div>
+<div class="spine-slider" role="region" aria-roledescription="カルーセル" aria-label="脊椎セラピーの紹介画像">
+<div class="spine-frame"><div class="spine-slide" role="group" aria-roledescription="スライド" aria-label="1 / 3"><img src="{{BASE}}assets/images/spine-woman.webp" alt="女性が専用ベッドで横になる脊椎セラピーの施術イメージ" width="1536" height="864" loading="eager" decoding="async"></div><div class="spine-slide" hidden role="group" aria-roledescription="スライド" aria-label="2 / 3"><img src="{{BASE}}assets/images/spine-man.webp" alt="男性が専用ベッドで横になる脊椎セラピーの施術イメージ" width="1536" height="864" loading="lazy" decoding="async"></div><div class="spine-slide" hidden role="group" aria-roledescription="スライド" aria-label="3 / 3"><img src="{{BASE}}assets/images/s-2016x1512_v-frms_webp_33618946-cf2f-420d-b22b-d9013a029444_regular.webp" alt="SOUの脊椎セラピー用V4ベッド" width="960" height="720" loading="lazy" decoding="async"></div><span class="spine-caption">施術イメージ</span></div>
+<div class="spine-controls" hidden><button type="button" data-prev aria-label="前の画像">‹</button><div class="spine-dots"><button type="button" data-slide="0" aria-label="画像1を表示" aria-current="true"></button><button type="button" data-slide="1" aria-label="画像2を表示" aria-current="false"></button><button type="button" data-slide="2" aria-label="画像3を表示" aria-current="false"></button></div><button type="button" data-next aria-label="次の画像">›</button><button type="button" data-play aria-label="自動再生を停止">停止</button></div></div>
 </section>
 <section class="section tinted">
 <div class="section-heading">

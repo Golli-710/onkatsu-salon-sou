@@ -1,0 +1,11 @@
+.spine-slider{min-width:0;align-self:center;background:var(--paper);color:var(--ink)}
+.spine-frame{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--bg)}
+.spine-slide{height:100%;width:100%}.spine-slide[hidden]{display:none}
+.spine-slide a{display:block;width:100%;height:100%}
+.spine-slide img{display:block;width:100%;height:100%;object-fit:contain}
+.spine-caption{position:absolute;bottom:8px;right:8px;padding:2px 8px;background:rgba(255,255,255,.9);font-size:12px;pointer-events:none}
+.spine-controls{display:flex;align-items:center;justify-content:center;gap:8px;padding:4px 8px;border-bottom:1px solid var(--line)}
+.spine-controls[hidden]{display:none}.spine-controls button{min-width:44px;min-height:44px;border:0;background:transparent;color:var(--green);cursor:pointer;font:inherit}
+.spine-controls [data-prev],.spine-controls [data-next]{font-size:28px}
+.spine-dots{display:flex}.spine-dots button{position:relative;min-width:36px}.spine-dots button:before{content:'';display:block;margin:auto;width:8px;height:8px;border:1px solid currentColor;border-radius:50%}.spine-dots button[aria-current=true]:before{background:currentColor}
+.spine-controls button:focus-visible,.spine-slide a:focus-visible{outline:2px solid var(--green);outline-offset:-3px}.spine-frame{touch-action:pan-y}
