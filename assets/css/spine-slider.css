@@ -9,3 +9,6 @@
 .spine-controls [data-prev],.spine-controls [data-next]{font-size:28px}
 .spine-dots{display:flex}.spine-dots button{position:relative;min-width:36px}.spine-dots button:before{content:'';display:block;margin:auto;width:8px;height:8px;border:1px solid currentColor;border-radius:50%}.spine-dots button[aria-current=true]:before{background:currentColor}
 .spine-controls button:focus-visible,.spine-slide a:focus-visible{outline:2px solid var(--green);outline-offset:-3px}.spine-frame{touch-action:pan-y}
+
+.spine-controls [data-play]{font-size:14px;opacity:.75}
+.spine-controls [data-play]:hover,.spine-controls [data-play]:focus-visible{opacity:1}

@@ -20,7 +20,8 @@
     };
     root.querySelector('.spine-controls').hidden = false;
     const updatePlay = () => {
-      play.textContent = stopped ? '再開' : '停止';
+      play.textContent = stopped ? '▶' : 'Ⅱ';
+      play.title = stopped ? '自動再生を再開' : '自動再生を停止';
       play.setAttribute('aria-label', stopped ? '自動再生を再開' : '自動再生を停止');
     };
     play.addEventListener('click', () => { stopped = !stopped; updatePlay(); schedule(); });
